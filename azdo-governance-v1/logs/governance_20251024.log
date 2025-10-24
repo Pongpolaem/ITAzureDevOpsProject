@@ -1,0 +1,223 @@
+2025-10-24 14:25:18 - governance - [32mINFO[0m - __init__:48 - ================================================================================
+2025-10-24 14:25:18 - governance - [32mINFO[0m - __init__:49 - Azure DevOps Governance Platform v1.0
+2025-10-24 14:25:18 - governance - [32mINFO[0m - __init__:50 - Environment: development
+2025-10-24 14:25:18 - governance - [32mINFO[0m - __init__:51 - ================================================================================
+2025-10-24 14:25:18 - governance - [32mINFO[0m - __enter__:139 - Starting: Initializing components
+2025-10-24 14:25:18 - governance.database - [32mINFO[0m - create_tables:174 - Database tables created/verified
+2025-10-24 14:25:18 - governance.database - [32mINFO[0m - __init__:169 - Database initialized: sqlite
+2025-10-24 14:25:18 - governance.azdo_client - [32mINFO[0m - __init__:44 - Azure DevOps client initialized for organization: MuangthaiinsurancePCL
+2025-10-24 14:25:19 - governance.azdo_client - [31mERROR[0m - test_connection:84 - Azure DevOps connection test failed: 401 Client Error: Unauthorized for url: https://dev.azure.com/MuangthaiinsurancePCL/_apis/projects?api-version=7.0
+2025-10-24 14:25:19 - governance - [31mERROR[0m - __exit__:149 - Failed: Initializing components (Duration: 0.57s) - Failed to connect to Azure DevOps
+2025-10-24 14:26:02 - governance - [32mINFO[0m - __init__:48 - ================================================================================
+2025-10-24 14:26:02 - governance - [32mINFO[0m - __init__:49 - Azure DevOps Governance Platform v1.0
+2025-10-24 14:26:02 - governance - [32mINFO[0m - __init__:50 - Environment: development
+2025-10-24 14:26:02 - governance - [32mINFO[0m - __init__:51 - ================================================================================
+2025-10-24 14:26:02 - governance - [32mINFO[0m - __enter__:139 - Starting: Initializing components
+2025-10-24 14:26:02 - governance.database - [32mINFO[0m - create_tables:174 - Database tables created/verified
+2025-10-24 14:26:02 - governance.database - [32mINFO[0m - __init__:169 - Database initialized: sqlite
+2025-10-24 14:26:02 - governance.azdo_client - [32mINFO[0m - __init__:44 - Azure DevOps client initialized for organization: MuangthaiinsurancePCL
+2025-10-24 14:26:02 - governance.azdo_client - [32mINFO[0m - test_connection:81 - Azure DevOps connection test successful
+2025-10-24 14:26:02 - governance.analytics - [32mINFO[0m - __init__:33 - Analytics engine initialized
+2025-10-24 14:26:02 - governance.reporting - [32mINFO[0m - __init__:39 - Report generator initialized. Output: reports
+2025-10-24 14:26:02 - governance - [32mINFO[0m - _initialize_components:99 - All components initialized successfully
+2025-10-24 14:26:02 - governance - [32mINFO[0m - __exit__:147 - Completed: Initializing components (Duration: 0.40s)
+2025-10-24 14:26:02 - governance - [32mINFO[0m - run_analysis:111 - Starting governance analysis
+2025-10-24 14:26:02 - governance - [32mINFO[0m - run_analysis:121 - Analyzing 1 project(s): IT-Develop2025
+2025-10-24 14:26:02 - governance - [32mINFO[0m - __enter__:139 - Starting: Analyzing project: IT-Develop2025
+2025-10-24 14:26:02 - governance.azdo_client - [31mERROR[0m - _execute_wiql_query:182 - WIQL query failed: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:26:02 - governance.azdo_client - [31mERROR[0m - get_work_items_for_project:137 - Failed to get work items for project IT-Develop2025: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:26:02 - governance - [31mERROR[0m - __exit__:149 - Failed: Analyzing project: IT-Develop2025 (Duration: 0.10s) - Failed to get work items: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:26:02 - governance - [31mERROR[0m - run_analysis:130 - Failed to analyze project IT-Develop2025: Failed to get work items: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:26:02 - governance - [31mERROR[0m - run:271 - Governance analysis failed: Failed to analyze any projects
+Traceback (most recent call last):
+  File "C:\Users\pongpol.a\Downloads\azdo-governance-v1\src\main.py", line 253, in run
+    summaries = self.run_analysis(projects)
+  File "C:\Users\pongpol.a\Downloads\azdo-governance-v1\src\main.py", line 134, in run_analysis
+    raise RuntimeError("Failed to analyze any projects")
+RuntimeError: Failed to analyze any projects
+2025-10-24 14:26:02 - governance.azdo_client - [32mINFO[0m - close:346 - Azure DevOps client session closed
+2025-10-24 14:26:03 - governance - [32mINFO[0m - close:315 - Governance platform shutdown complete
+2025-10-24 14:32:04 - governance - [32mINFO[0m - __init__:48 - ================================================================================
+2025-10-24 14:32:04 - governance - [32mINFO[0m - __init__:49 - Azure DevOps Governance Platform v1.0
+2025-10-24 14:32:04 - governance - [32mINFO[0m - __init__:50 - Environment: development
+2025-10-24 14:32:04 - governance - [32mINFO[0m - __init__:51 - ================================================================================
+2025-10-24 14:32:04 - governance - [32mINFO[0m - __enter__:139 - Starting: Initializing components
+2025-10-24 14:32:04 - governance.database - [32mINFO[0m - create_tables:174 - Database tables created/verified
+2025-10-24 14:32:04 - governance.database - [32mINFO[0m - __init__:169 - Database initialized: sqlite
+2025-10-24 14:32:04 - governance.azdo_client - [32mINFO[0m - __init__:44 - Azure DevOps client initialized for organization: MuangthaiinsurancePCL
+2025-10-24 14:32:05 - governance.azdo_client - [32mINFO[0m - test_connection:81 - Azure DevOps connection test successful
+2025-10-24 14:32:05 - governance.analytics - [32mINFO[0m - __init__:33 - Analytics engine initialized
+2025-10-24 14:32:05 - governance.reporting - [32mINFO[0m - __init__:39 - Report generator initialized. Output: reports
+2025-10-24 14:32:05 - governance - [32mINFO[0m - _initialize_components:99 - All components initialized successfully
+2025-10-24 14:32:05 - governance - [32mINFO[0m - __exit__:147 - Completed: Initializing components (Duration: 0.46s)
+2025-10-24 14:32:05 - governance - [32mINFO[0m - run_analysis:111 - Starting governance analysis
+2025-10-24 14:32:05 - governance - [32mINFO[0m - run_analysis:121 - Analyzing 1 project(s): IT-Develop2025
+2025-10-24 14:32:05 - governance - [32mINFO[0m - __enter__:139 - Starting: Analyzing project: IT-Develop2025
+2025-10-24 14:32:05 - governance.azdo_client - [31mERROR[0m - _execute_wiql_query:182 - WIQL query failed: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:32:05 - governance.azdo_client - [31mERROR[0m - get_work_items_for_project:137 - Failed to get work items for project IT-Develop2025: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:32:05 - governance - [31mERROR[0m - __exit__:149 - Failed: Analyzing project: IT-Develop2025 (Duration: 0.09s) - Failed to get work items: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:32:05 - governance - [31mERROR[0m - run_analysis:130 - Failed to analyze project IT-Develop2025: Failed to get work items: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:32:05 - governance - [31mERROR[0m - run:271 - Governance analysis failed: Failed to analyze any projects
+Traceback (most recent call last):
+  File "C:\Users\pongpol.a\Downloads\azdo-governance-v1\src\main.py", line 253, in run
+    summaries = self.run_analysis(projects)
+  File "C:\Users\pongpol.a\Downloads\azdo-governance-v1\src\main.py", line 134, in run_analysis
+    raise RuntimeError("Failed to analyze any projects")
+RuntimeError: Failed to analyze any projects
+2025-10-24 14:32:05 - governance.azdo_client - [32mINFO[0m - close:346 - Azure DevOps client session closed
+2025-10-24 14:32:05 - governance - [32mINFO[0m - close:315 - Governance platform shutdown complete
+2025-10-24 14:32:29 - governance - [32mINFO[0m - __init__:48 - ================================================================================
+2025-10-24 14:32:29 - governance - [32mINFO[0m - __init__:49 - Azure DevOps Governance Platform v1.0
+2025-10-24 14:32:29 - governance - [32mINFO[0m - __init__:50 - Environment: development
+2025-10-24 14:32:29 - governance - [32mINFO[0m - __init__:51 - ================================================================================
+2025-10-24 14:32:29 - governance - [32mINFO[0m - __enter__:139 - Starting: Initializing components
+2025-10-24 14:32:29 - governance.database - [32mINFO[0m - create_tables:174 - Database tables created/verified
+2025-10-24 14:32:29 - governance.database - [32mINFO[0m - __init__:169 - Database initialized: sqlite
+2025-10-24 14:32:29 - governance.azdo_client - [32mINFO[0m - __init__:44 - Azure DevOps client initialized for organization: MuangthaiinsurancePCL
+2025-10-24 14:32:29 - governance.azdo_client - [31mERROR[0m - test_connection:84 - Azure DevOps connection test failed: 401 Client Error: Unauthorized for url: https://dev.azure.com/MuangthaiinsurancePCL/_apis/projects?api-version=7.0
+2025-10-24 14:32:29 - governance - [31mERROR[0m - __exit__:149 - Failed: Initializing components (Duration: 0.29s) - Failed to connect to Azure DevOps
+2025-10-24 14:33:02 - governance - [32mINFO[0m - __init__:48 - ================================================================================
+2025-10-24 14:33:02 - governance - [32mINFO[0m - __init__:49 - Azure DevOps Governance Platform v1.0
+2025-10-24 14:33:02 - governance - [32mINFO[0m - __init__:50 - Environment: development
+2025-10-24 14:33:02 - governance - [32mINFO[0m - __init__:51 - ================================================================================
+2025-10-24 14:33:02 - governance - [32mINFO[0m - __enter__:139 - Starting: Initializing components
+2025-10-24 14:33:02 - governance.database - [32mINFO[0m - create_tables:174 - Database tables created/verified
+2025-10-24 14:33:02 - governance.database - [32mINFO[0m - __init__:169 - Database initialized: sqlite
+2025-10-24 14:33:02 - governance.azdo_client - [32mINFO[0m - __init__:44 - Azure DevOps client initialized for organization: MuangthaiinsurancePCL
+2025-10-24 14:33:02 - governance.azdo_client - [32mINFO[0m - test_connection:81 - Azure DevOps connection test successful
+2025-10-24 14:33:02 - governance.analytics - [32mINFO[0m - __init__:33 - Analytics engine initialized
+2025-10-24 14:33:02 - governance.reporting - [32mINFO[0m - __init__:39 - Report generator initialized. Output: reports
+2025-10-24 14:33:02 - governance - [32mINFO[0m - _initialize_components:99 - All components initialized successfully
+2025-10-24 14:33:02 - governance - [32mINFO[0m - __exit__:147 - Completed: Initializing components (Duration: 0.44s)
+2025-10-24 14:33:02 - governance - [32mINFO[0m - run_analysis:111 - Starting governance analysis
+2025-10-24 14:33:02 - governance - [32mINFO[0m - run_analysis:121 - Analyzing 1 project(s): IT-Develop2025
+2025-10-24 14:33:02 - governance - [32mINFO[0m - __enter__:139 - Starting: Analyzing project: IT-Develop2025
+2025-10-24 14:33:02 - governance.azdo_client - [31mERROR[0m - _execute_wiql_query:182 - WIQL query failed: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:33:02 - governance.azdo_client - [31mERROR[0m - get_work_items_for_project:137 - Failed to get work items for project IT-Develop2025: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:33:02 - governance - [31mERROR[0m - __exit__:149 - Failed: Analyzing project: IT-Develop2025 (Duration: 0.10s) - Failed to get work items: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:33:02 - governance - [31mERROR[0m - run_analysis:130 - Failed to analyze project IT-Develop2025: Failed to get work items: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:33:02 - governance - [31mERROR[0m - run:271 - Governance analysis failed: Failed to analyze any projects
+Traceback (most recent call last):
+  File "C:\Users\pongpol.a\Downloads\azdo-governance-v1\src\main.py", line 253, in run
+    summaries = self.run_analysis(projects)
+  File "C:\Users\pongpol.a\Downloads\azdo-governance-v1\src\main.py", line 134, in run_analysis
+    raise RuntimeError("Failed to analyze any projects")
+RuntimeError: Failed to analyze any projects
+2025-10-24 14:33:02 - governance.azdo_client - [32mINFO[0m - close:346 - Azure DevOps client session closed
+2025-10-24 14:33:02 - governance - [32mINFO[0m - close:315 - Governance platform shutdown complete
+2025-10-24 14:34:04 - governance - [32mINFO[0m - __init__:48 - ================================================================================
+2025-10-24 14:34:04 - governance - [32mINFO[0m - __init__:49 - Azure DevOps Governance Platform v1.0
+2025-10-24 14:34:04 - governance - [32mINFO[0m - __init__:50 - Environment: development
+2025-10-24 14:34:04 - governance - [32mINFO[0m - __init__:51 - ================================================================================
+2025-10-24 14:34:04 - governance - [32mINFO[0m - __enter__:139 - Starting: Initializing components
+2025-10-24 14:34:04 - governance.database - [32mINFO[0m - create_tables:174 - Database tables created/verified
+2025-10-24 14:34:04 - governance.database - [32mINFO[0m - __init__:169 - Database initialized: sqlite
+2025-10-24 14:34:04 - governance.azdo_client - [32mINFO[0m - __init__:44 - Azure DevOps client initialized for organization: MuangthaiinsurancePCL
+2025-10-24 14:34:05 - governance.azdo_client - [32mINFO[0m - test_connection:81 - Azure DevOps connection test successful
+2025-10-24 14:34:05 - governance.analytics - [32mINFO[0m - __init__:33 - Analytics engine initialized
+2025-10-24 14:34:05 - governance.reporting - [32mINFO[0m - __init__:39 - Report generator initialized. Output: reports
+2025-10-24 14:34:05 - governance - [32mINFO[0m - _initialize_components:99 - All components initialized successfully
+2025-10-24 14:34:05 - governance - [32mINFO[0m - __exit__:147 - Completed: Initializing components (Duration: 0.44s)
+2025-10-24 14:34:05 - governance - [32mINFO[0m - run_analysis:111 - Starting governance analysis
+2025-10-24 14:34:05 - governance - [32mINFO[0m - run_analysis:121 - Analyzing 1 project(s): IT-Develop2025
+2025-10-24 14:34:05 - governance - [32mINFO[0m - __enter__:139 - Starting: Analyzing project: IT-Develop2025
+2025-10-24 14:34:05 - governance.azdo_client - [31mERROR[0m - _execute_wiql_query:182 - WIQL query failed: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:34:05 - governance.azdo_client - [31mERROR[0m - get_work_items_for_project:137 - Failed to get work items for project IT-Develop2025: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:34:05 - governance - [31mERROR[0m - __exit__:149 - Failed: Analyzing project: IT-Develop2025 (Duration: 0.09s) - Failed to get work items: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:34:05 - governance - [31mERROR[0m - run_analysis:130 - Failed to analyze project IT-Develop2025: Failed to get work items: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:34:05 - governance - [31mERROR[0m - run:271 - Governance analysis failed: Failed to analyze any projects
+Traceback (most recent call last):
+  File "C:\Users\pongpol.a\Downloads\azdo-governance-v1\src\main.py", line 253, in run
+    summaries = self.run_analysis(projects)
+  File "C:\Users\pongpol.a\Downloads\azdo-governance-v1\src\main.py", line 134, in run_analysis
+    raise RuntimeError("Failed to analyze any projects")
+RuntimeError: Failed to analyze any projects
+2025-10-24 14:34:05 - governance.azdo_client - [32mINFO[0m - close:346 - Azure DevOps client session closed
+2025-10-24 14:34:05 - governance - [32mINFO[0m - close:315 - Governance platform shutdown complete
+2025-10-24 14:36:54 - governance - [32mINFO[0m - __init__:48 - ================================================================================
+2025-10-24 14:36:54 - governance - [32mINFO[0m - __init__:49 - Azure DevOps Governance Platform v1.0
+2025-10-24 14:36:54 - governance - [32mINFO[0m - __init__:50 - Environment: development
+2025-10-24 14:36:54 - governance - [32mINFO[0m - __init__:51 - ================================================================================
+2025-10-24 14:36:54 - governance - [32mINFO[0m - __enter__:139 - Starting: Initializing components
+2025-10-24 14:36:54 - governance.database - [32mINFO[0m - create_tables:174 - Database tables created/verified
+2025-10-24 14:36:54 - governance.database - [32mINFO[0m - __init__:169 - Database initialized: sqlite
+2025-10-24 14:36:54 - governance.azdo_client - [32mINFO[0m - __init__:44 - Azure DevOps client initialized for organization: MuangthaiinsurancePCL
+2025-10-24 14:36:54 - governance.azdo_client - [32mINFO[0m - test_connection:81 - Azure DevOps connection test successful
+2025-10-24 14:36:54 - governance.analytics - [32mINFO[0m - __init__:33 - Analytics engine initialized
+2025-10-24 14:36:54 - governance.reporting - [32mINFO[0m - __init__:39 - Report generator initialized. Output: reports
+2025-10-24 14:36:54 - governance - [32mINFO[0m - _initialize_components:99 - All components initialized successfully
+2025-10-24 14:36:54 - governance - [32mINFO[0m - __exit__:147 - Completed: Initializing components (Duration: 0.48s)
+2025-10-24 14:36:54 - governance - [32mINFO[0m - run_analysis:111 - Starting governance analysis
+2025-10-24 14:36:54 - governance - [32mINFO[0m - run_analysis:121 - Analyzing 1 project(s): IT-Develop2025
+2025-10-24 14:36:54 - governance - [32mINFO[0m - __enter__:139 - Starting: Analyzing project: IT-Develop2025
+2025-10-24 14:36:54 - governance.azdo_client - [31mERROR[0m - _execute_wiql_query:182 - WIQL query failed: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:36:54 - governance.azdo_client - [31mERROR[0m - get_work_items_for_project:137 - Failed to get work items for project IT-Develop2025: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:36:54 - governance - [31mERROR[0m - __exit__:149 - Failed: Analyzing project: IT-Develop2025 (Duration: 0.11s) - Failed to get work items: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:36:54 - governance - [31mERROR[0m - run_analysis:130 - Failed to analyze project IT-Develop2025: Failed to get work items: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:36:54 - governance - [31mERROR[0m - run:271 - Governance analysis failed: Failed to analyze any projects
+Traceback (most recent call last):
+  File "C:\Users\pongpol.a\Downloads\azdo-governance-v1\src\main.py", line 253, in run
+    summaries = self.run_analysis(projects)
+  File "C:\Users\pongpol.a\Downloads\azdo-governance-v1\src\main.py", line 134, in run_analysis
+    raise RuntimeError("Failed to analyze any projects")
+RuntimeError: Failed to analyze any projects
+2025-10-24 14:36:54 - governance.azdo_client - [32mINFO[0m - close:346 - Azure DevOps client session closed
+2025-10-24 14:36:54 - governance - [32mINFO[0m - close:315 - Governance platform shutdown complete
+2025-10-24 14:43:29 - governance - [32mINFO[0m - __init__:48 - ================================================================================
+2025-10-24 14:43:29 - governance - [32mINFO[0m - __init__:49 - Azure DevOps Governance Platform v1.0
+2025-10-24 14:43:29 - governance - [32mINFO[0m - __init__:50 - Environment: development
+2025-10-24 14:43:29 - governance - [32mINFO[0m - __init__:51 - ================================================================================
+2025-10-24 14:43:29 - governance - [32mINFO[0m - __enter__:139 - Starting: Initializing components
+2025-10-24 14:43:29 - governance.database - [32mINFO[0m - create_tables:174 - Database tables created/verified
+2025-10-24 14:43:29 - governance.database - [32mINFO[0m - __init__:169 - Database initialized: sqlite
+2025-10-24 14:43:29 - governance.azdo_client - [32mINFO[0m - __init__:44 - Azure DevOps client initialized for organization: MuangthaiinsurancePCL
+2025-10-24 14:43:29 - governance.azdo_client - [32mINFO[0m - test_connection:81 - Azure DevOps connection test successful
+2025-10-24 14:43:29 - governance.analytics - [32mINFO[0m - __init__:33 - Analytics engine initialized
+2025-10-24 14:43:29 - governance.reporting - [32mINFO[0m - __init__:39 - Report generator initialized. Output: reports
+2025-10-24 14:43:29 - governance - [32mINFO[0m - _initialize_components:99 - All components initialized successfully
+2025-10-24 14:43:29 - governance - [32mINFO[0m - __exit__:147 - Completed: Initializing components (Duration: 0.48s)
+2025-10-24 14:43:29 - governance - [32mINFO[0m - run_analysis:111 - Starting governance analysis
+2025-10-24 14:43:29 - governance - [32mINFO[0m - run_analysis:121 - Analyzing 1 project(s): IT-Develop2025
+2025-10-24 14:43:29 - governance - [32mINFO[0m - __enter__:139 - Starting: Analyzing project: IT-Develop2025
+2025-10-24 14:43:29 - governance.azdo_client - [31mERROR[0m - _execute_wiql_query:182 - WIQL query failed: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:43:29 - governance.azdo_client - [31mERROR[0m - get_work_items_for_project:137 - Failed to get work items for project IT-Develop2025: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:43:29 - governance - [31mERROR[0m - __exit__:149 - Failed: Analyzing project: IT-Develop2025 (Duration: 0.10s) - Failed to get work items: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:43:29 - governance - [31mERROR[0m - run_analysis:130 - Failed to analyze project IT-Develop2025: Failed to get work items: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:43:29 - governance - [31mERROR[0m - run:271 - Governance analysis failed: Failed to analyze any projects
+Traceback (most recent call last):
+  File "C:\Users\pongpol.a\Downloads\azdo-governance-v1\src\main.py", line 253, in run
+    summaries = self.run_analysis(projects)
+  File "C:\Users\pongpol.a\Downloads\azdo-governance-v1\src\main.py", line 134, in run_analysis
+    raise RuntimeError("Failed to analyze any projects")
+RuntimeError: Failed to analyze any projects
+2025-10-24 14:43:29 - governance.azdo_client - [32mINFO[0m - close:346 - Azure DevOps client session closed
+2025-10-24 14:43:29 - governance - [32mINFO[0m - close:315 - Governance platform shutdown complete
+2025-10-24 14:46:37 - governance - [32mINFO[0m - __init__:48 - ================================================================================
+2025-10-24 14:46:37 - governance - [32mINFO[0m - __init__:49 - Azure DevOps Governance Platform v1.0
+2025-10-24 14:46:37 - governance - [32mINFO[0m - __init__:50 - Environment: development
+2025-10-24 14:46:37 - governance - [32mINFO[0m - __init__:51 - ================================================================================
+2025-10-24 14:46:37 - governance - [32mINFO[0m - __enter__:139 - Starting: Initializing components
+2025-10-24 14:46:37 - governance.database - [32mINFO[0m - create_tables:174 - Database tables created/verified
+2025-10-24 14:46:37 - governance.database - [32mINFO[0m - __init__:169 - Database initialized: sqlite
+2025-10-24 14:46:37 - governance.azdo_client - [32mINFO[0m - __init__:44 - Azure DevOps client initialized for organization: MuangthaiinsurancePCL
+2025-10-24 14:46:39 - governance.azdo_client - [32mINFO[0m - test_connection:81 - Azure DevOps connection test successful
+2025-10-24 14:46:39 - governance.analytics - [32mINFO[0m - __init__:33 - Analytics engine initialized
+2025-10-24 14:46:39 - governance.reporting - [32mINFO[0m - __init__:39 - Report generator initialized. Output: reports
+2025-10-24 14:46:39 - governance - [32mINFO[0m - _initialize_components:99 - All components initialized successfully
+2025-10-24 14:46:39 - governance - [32mINFO[0m - __exit__:147 - Completed: Initializing components (Duration: 1.52s)
+2025-10-24 14:46:39 - governance - [32mINFO[0m - run_analysis:111 - Starting governance analysis
+2025-10-24 14:46:39 - governance - [32mINFO[0m - run_analysis:121 - Analyzing 1 project(s): IT-Develop2025
+2025-10-24 14:46:39 - governance - [32mINFO[0m - __enter__:139 - Starting: Analyzing project: IT-Develop2025
+2025-10-24 14:46:39 - governance.azdo_client - [31mERROR[0m - _execute_wiql_query:182 - WIQL query failed: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:46:39 - governance.azdo_client - [31mERROR[0m - get_work_items_for_project:137 - Failed to get work items for project IT-Develop2025: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:46:39 - governance - [31mERROR[0m - __exit__:149 - Failed: Analyzing project: IT-Develop2025 (Duration: 0.42s) - Failed to get work items: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:46:39 - governance - [31mERROR[0m - run_analysis:130 - Failed to analyze project IT-Develop2025: Failed to get work items: Failed to execute WIQL query: Expecting value: line 3 column 1 (char 4)
+2025-10-24 14:46:39 - governance - [31mERROR[0m - run:271 - Governance analysis failed: Failed to analyze any projects
+Traceback (most recent call last):
+  File "C:\Users\pongpol.a\Downloads\azdo-governance-v1\src\main.py", line 253, in run
+    summaries = self.run_analysis(projects)
+  File "C:\Users\pongpol.a\Downloads\azdo-governance-v1\src\main.py", line 134, in run_analysis
+    raise RuntimeError("Failed to analyze any projects")
+RuntimeError: Failed to analyze any projects
+2025-10-24 14:46:39 - governance.azdo_client - [32mINFO[0m - close:346 - Azure DevOps client session closed
+2025-10-24 14:46:39 - governance - [32mINFO[0m - close:315 - Governance platform shutdown complete

@@ -1,0 +1,27 @@
+# Azure DevOps Governance Platform v1.0
+# Python Dependencies
+
+# Core dependencies
+requests>=2.31.0
+pyyaml>=6.0.1
+python-dateutil>=2.8.2
+
+# Azure SDK
+azure-identity>=1.15.0
+azure-keyvault-secrets>=4.7.0
+
+# Database
+sqlalchemy>=2.0.23
+psycopg2-binary>=2.9.9  # For PostgreSQL support
+pyodbc>=5.0.1  # For SQL Server support
+
+# Excel/CSV reporting
+openpyxl>=3.1.2
+pandas>=2.1.4
+
+# Logging and utilities
+colorama>=0.4.6  # For colored console output
+
+# Optional: For advanced features
+# sendgrid>=6.11.0  # For email alerts
+# slack-sdk>=3.26.1  # For Slack notifications

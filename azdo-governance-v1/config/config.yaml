@@ -1,0 +1,56 @@
+# Configuration for Azure DevOps Governance Platform
+# Production-ready version 1.0
+
+# Azure DevOps Configuration
+azure_devops:
+  organization: "MuangthaiinsurancePCL"
+  base_url: "https://dev.azure.com/MuangthaiinsurancePCL"
+  api_version: "7.0"
+  projects:
+    - "IT-Develop2025"
+    # Add more projects as needed
+  batch_size: 200  # Number of work items to fetch per API call
+  timeout: 30  # API timeout in seconds
+
+# Database Configuration
+database:
+  type: "sqlite"  # Options: sqlite, postgresql, sqlserver
+  database: "./data/governance.db"
+  # For PostgreSQL/SQL Server, uncomment and configure:
+  # host: "localhost"
+  # port: 5432
+  # username: "governance_user"
+  # password: null  # Will be retrieved from Key Vault or environment variable
+
+# Analysis Configuration
+analysis:
+  demand_supply_threshold: 2.0  # Alert when demand/supply ratio exceeds this
+  stale_item_days: 180  # Consider items stale after this many days
+  high_load_threshold: 200  # Consider team member overloaded above this
+  critical_priority_items: 500  # Threshold for critical priority item count
+
+# Alerting Configuration
+alerting:
+  enabled: false  # Enable/disable alerting
+  email_recipients:
+    # - "governance@company.com"
+    # - "manager@company.com"
+  teams_webhook_url: null  # Microsoft Teams webhook URL
+  slack_webhook_url: null  # Slack webhook URL
+  alert_on_high_demand_ratio: true
+  alert_on_stale_items: true
+
+# Reporting Configuration
+reporting:
+  output_directory: "./reports"
+  generate_html: true
+  generate_csv: true
+  generate_excel: true
+  include_charts: true
+
+# Security Configuration
+use_key_vault: false  # Set to true to use Azure Key Vault for secrets
+key_vault_url: null  # e.g., "https://your-keyvault.vault.azure.net/"
+
+# Logging Configuration
+log_level: "DEBUG"  # Options: DEBUG, INFO, WARNING, ERROR, CRITICAL

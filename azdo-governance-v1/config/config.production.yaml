@@ -1,0 +1,43 @@
+# Production Configuration for Azure DevOps Governance Platform
+# Version 1.0
+
+azure_devops:
+  organization: "MuangthaiinsurancePCL"
+  base_url: "https://dev.azure.com/MuangthaiinsurancePCL"
+  api_version: "7.0"
+  projects:
+    - "IT-Develop2025"
+  batch_size: 200
+  timeout: 30
+
+database:
+  type: "sqlite"
+  database: "./data/governance.db"
+
+analysis:
+  demand_supply_threshold: 2.0
+  stale_item_days: 180
+  high_load_threshold: 200
+  critical_priority_items: 500
+
+alerting:
+  enabled: true
+  email_recipients:
+    - "governance@company.com"
+  teams_webhook_url: null
+  slack_webhook_url: null
+  alert_on_high_demand_ratio: true
+  alert_on_stale_items: true
+
+reporting:
+  output_directory: "./reports"
+  generate_html: true
+  generate_csv: true
+  generate_excel: true
+  include_charts: true
+
+# PRODUCTION SECURITY: Use Azure Key Vault
+use_key_vault: true
+key_vault_url: "https://kv-azdo-governance-prod.vault.azure.net/"
+
+log_level: "INFO"
